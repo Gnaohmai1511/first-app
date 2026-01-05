@@ -67,7 +67,7 @@ end
 
 
 group :development do
-  gem 'sqlite3', '~> 1.6'
+  gem 'sqlite3', '~> 2.9'
 end
 
 group :assets do
