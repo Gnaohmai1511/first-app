@@ -71,5 +71,5 @@ group :development do
 end
 
 group :assets do
-  gem 'uglifier', '1.2.3'
+  gem 'uglifier', '4.2.1'
 end
